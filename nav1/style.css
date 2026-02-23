@@ -1,0 +1,51 @@
+ul li {
+    list-style: none;
+    float: left;
+    height: 44px;
+    padding: 10px 5px;
+    margin: 5px;
+    background: rgb(255, 255, 255);;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    width: 175px;
+    height: 40px;
+    text-align: center;
+    line-height: 53px;
+    border-bottom: 4px solid red;
+    transition: 0.5s all linear;
+}
+
+li:nth-child(1) a {
+    border-color: darkviolet;
+}
+li:nth-child(2) a {
+    border-color: aqua;
+}
+li:nth-child(3) a {
+    border-color: green;
+}
+li:nth-child(4) a {
+    border-color: goldenrod;
+}
+
+li:nth-child(1) a:hover {
+   border-bottom: 35px solid darkviolet;
+   height: 9px
+}
+li:nth-child(2) a:hover {
+    border-bottom: 35px solid aqua;
+    height: 9px
+}
+li:nth-child(3) a:hover {
+    border-bottom: 35px solid green;
+    height: 9px
+}
+li:nth-child(4) a:hover {
+    border-bottom: 35px solid goldenrod;
+    height: 9px
+}

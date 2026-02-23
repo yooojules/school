@@ -1,0 +1,33 @@
+.ballon {
+    font-family: Arial;
+    font-size: 20px;
+    text-align: center;
+    width: 300px;
+    padding: 30px;
+    background-image: linear-gradient(red, lightblue, orange);
+    color: white;
+    margin: 50px auto;
+    border-radius: 50%;
+    position: relative;
+}
+.ballon:before {
+    content:"";
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-image: linear-gradient(red, lightblue, orange);
+    border-radius: 50%;
+    position: absolute;
+    bottom: -3px;
+}
+.ballon:after {
+    content: "";
+    display: block;
+    width: 14px;
+    height: 14px;
+    background-image: linear-gradient(red, lightblue, orange);
+    border-radius: 50%;
+    position: absolute;
+    bottom: -20px;
+    left: 20px;
+}

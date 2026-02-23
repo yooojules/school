@@ -1,0 +1,40 @@
+body {
+    background-color: #f0f5f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+h1 {
+    color: #1c1c1c;
+    text-align: center;
+}
+
+img {
+    width: 200px;
+}
+
+h2 {
+    color: #007bff;
+}
+
+table {
+    background-color: white;
+    width: 100%;
+}
+
+th {
+    background-color: #292929;
+    color: white;
+}
+
+li {
+    color: #ff0800;
+}
+
+marquee {
+    background-color: black;
+    color: yellow;
+    font-size: 24px;
+    padding: 10px;
+    margin-top: 20px;
+}
